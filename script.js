@@ -65,17 +65,17 @@ sayHello("Romain");
 sayHello("Alexandre");
 
 
-function presentProfile(profil) {
+function presentProfile(profile) {
     return `Je suis ${profile.firstName} ${profile.lastName},j'habite à ${profile.city} et j'ai ${profile.followers} abonnés.`;
 };
 
-let presentation = presentProfile();
+let presentation = presentProfile(profile);
 console.log(presentation);
 
-function logProfile(profil) {
+function logProfile(profile) {
     console.log(`Je suis ${profile.firstName} ${profile.lastName},j'habite à ${profile.city} et j'ai ${profile.followers} abonnés.`);
 }
 
-let newPresent = logProfile();
+let newPresent = logProfile(profile);
 
 // l'un me retourne la valeur, l'autre me l'affiche simplement dans la console.
