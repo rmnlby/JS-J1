@@ -79,3 +79,58 @@ function logProfile(profile) {
 let newPresent = logProfile(profile);
 
 // l'un me retourne la valeur, l'autre me l'affiche simplement dans la console.
+
+let temperature = 21;
+let isEmanciped = true;
+
+if(age >= 18) {
+    console.log("tu es majeur");
+} else {
+    console.log("tu es mineur");
+}
+
+if (temperature < 0) {
+    console.log("il gèle");
+} else if (temperature < 15) {
+    console.log("il fait frais");
+} else if (temperature < 25) {
+    console.log("il fait bon");
+} else {
+    console.log("il fait chaud")
+}
+
+if (age >= 18 || !isEmanciped) {
+    console.log("j'ai l'appart")
+} else {
+    console.log("j'ai pas l'appart")
+}
+
+
+// Atelier conditions
+
+let price = 12.5;
+
+let quantity = 3;
+
+let total = price*quantity;
+
+console.log("Total : " + total + " €");
+
+console.log(quantity % 2 === 0);
+
+if (total >= 30) {
+    console.log("Livraison offerte");
+} else {
+    console.log("Livraison 4,99€");
+}
+
+let isMember = true;
+
+if (isMember && total >= 20) {
+    console.log((1-10/100)*total);
+}
+
+let orderType = quantity > 5 ? "Commande en gros":"Commande classique"
+
+console.log(orderType);
+
