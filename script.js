@@ -134,3 +134,37 @@ let orderType = quantity > 5 ? "Commande en gros":"Commande classique"
 
 console.log(orderType);
 
+// atelier boucle
+
+for (let i = 1; i <= 10 ; i++) {console.log(i);} 
+
+for (let o = 1; o < 20; o++) {if (o % 2 === 0){console.log(o);}}
+
+const fruits = ["pomme","banane","kiwi","fraise"];
+
+for (let x = 0; x < fruits.length; x++){
+console.log(`${x+1}.${fruits[x]}`);    
+}
+
+const prices = [3,12,7,25,9];
+
+let totalPrice = 0;
+
+
+for (const price of prices) {
+totalPrice += price;
+}
+
+console.log(`Total : ${totalPrice} €`);
+
+let compte = 5
+
+while(compte >= 0) {
+    console.log(compte); 
+    compte --;
+
+    if (compte === 0) {
+        console.log("Décollage !");
+        break;
+    }
+} 
