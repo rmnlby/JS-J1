@@ -136,15 +136,23 @@ console.log(orderType);
 
 // atelier boucle
 
-for (let i = 1; i <= 10 ; i++) {console.log(i);} 
+for (let i = 1; i <= 10 ; i++) {
+    console.log(i);
+} 
 
-for (let o = 1; o < 20; o++) {if (o % 2 === 0){console.log(o);}}
+for (let o = 1; o < 20; o++) {
+    if (o % 2 === 0){
+        console.log(o);
+    }
+}
 
 const fruits = ["pomme","banane","kiwi","fraise"];
 
 for (let x = 0; x < fruits.length; x++){
 console.log(`${x+1}.${fruits[x]}`);    
 }
+
+console.log("------Prices-------");
 
 const prices = [3,12,7,25,9];
 
@@ -156,6 +164,8 @@ totalPrice += price;
 }
 
 console.log(`Total : ${totalPrice} €`);
+
+console.log("-----Décompte------");
 
 let compte = 5
 
